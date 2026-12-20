@@ -1,0 +1,11 @@
+[package]
+name = "serial-port-reader"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+chrono = "0.4.46"
+eframe = "0.38.1"
+egui_plot = "0.39.0"
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+serialport = "4.10.1"
