@@ -47,3 +47,7 @@ SELECT s.id, s.port, s.started_at, count(m.id) AS messages
 FROM sessions s LEFT JOIN messages m ON m.session_id = s.id
 GROUP BY s.id;
 ```
+
+## License
+
+[MIT](LICENSE)
